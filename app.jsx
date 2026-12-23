@@ -3,6 +3,7 @@ import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { HashRouter, Routes, Route, Link } from 'react-router-dom';
 // --- componentes
+import Sidebar, { icons } from './components/Sidebar.jsx';
 // --- pages ---
 import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
@@ -39,11 +40,7 @@ const SideBar = ({ children }) => {
 /* --- renderer --- */
 const Renderer = ({ renderList }) => (
   <main className="flex flex-1 bg-white !p-0">
-    <SideBar>
-      {renderList.map((item) => (
-        <NavLink key={item.path} to={item.path} label={item.label} />
-      ))}
-    </SideBar>
+    <Sidebar items={renderList} />
     <section className="flex flex-col flex-1 !h-[100dvh] overflow-y-scroll m-0 p-0">
       <Routes>
         {renderList.map((item) => (
