@@ -16,7 +16,7 @@ const renderList = [
   {
     Element: YouTubeChannelChecklist,
     path: '/plano-de-lancamento:-canal-br-+-canal-eua',
-    label: 'Plano de lançamento: Canal BR + Canal EUA',
+    label: 'Canal BR — produção v2',
   },
 ];
 
