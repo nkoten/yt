@@ -11,6 +11,8 @@ Qualquer ⛔ nos blocos B, C ou D impede a produção até corrigir. O Ceo receb
 - [ ] Há escalada real (cada virada piora ou muda o jogo), sem trecho morto no meio?
 - [ ] O desfecho paga a promessa (não é "foi tudo um sonho" nem final cortado sem sentido)?
 - [ ] O episódio combina com a promessa única do canal?
+- [ ] O convite é identificável: dá para apontar o momento em que o narrador deixou o ser entrar na casa, na vida, na cabeça, no sonho, no corpo ou na família?
+- [ ] A frase-assinatura do canal, **“Eu deixei entrar”**, entra na história de forma natural (abertura, virada ou encerramento), sem forçar?
 - [ ] Dá vontade de comentar uma teoria ou pedir o próximo? (sinal de comunidade)
 
 ## B. A plataforma vai amar ou odiar? (YouTube e monetização)
