@@ -1,0 +1,100 @@
+# Identidade do canal — Eu Deixei Entrar
+
+> Decisões tomadas por Ceo + Guilinho em 2026-12-23.
+> Este documento é a fonte oficial da identidade do canal dentro do projeto `nkoten/yt`.
+> Status: nome e promessa decididos; canal ainda não criado; artes, logo, voz e estilo visual em definição.
+
+## Nome e promessa
+
+- **Nome do canal:** Eu Deixei Entrar
+- **Promessa:** histórias de quem deixou o outro lado entrar na própria vida.
+- **Frase-assinatura dentro das histórias:** “Eu deixei entrar.”
+  - A assinatura é o próprio nome do canal, repetido de forma natural na abertura, numa virada ou no encerramento.
+  - Motivo: funciona como refrão de música. Quem lembra a frase lembra o nome do canal e consegue espalhar.
+- **Regra do universo:** eles não invadem. Eles esperam ser convidados. E o terror está em perceber, tarde demais, qual foi o convite.
+
+## Formato
+
+- Animação acontecendo enquanto um narrador conta a história.
+- Narração em primeira pessoa: em geral, quem narra é a pessoa que está vivenciando ou vivenciou a história.
+- Histórias detalhadas de suspense, terror e ficção sombria, com contato com outros seres: alienígenas, vampiros, anjos, demônios, gnomos e outros.
+- A história deve soar como se pudesse ter acontecido e dar essa sensação ao ouvinte, sem afirmar que aconteceu de fato. A descrição do vídeo informa que é ficção.
+- Algumas histórias podem começar com algo vivido na infância e se desenrolar com o protagonista adulto, narrando a lembrança.
+- Não é canal de manual, regras de sobrevivência ou dicas para o ouvinte. Manual Noturno foi apenas referência de formato (animação + narração), nunca cópia.
+- Episódios longos de 8–12 minutos desde o primeiro, conforme decisão do Ceo.
+- Piloto: 3 episódios, 1 vídeo a cada 1–2 semanas, 2 Shorts derivados por episódio, custo zero até haver sinal de clique e retenção.
+
+## O que significa “deixar entrar”
+
+O convite não precisa ser abrir a porta de casa. O ser pode entrar:
+
+- na casa;
+- na vida;
+- na cabeça;
+- no sonho;
+- no corpo;
+- na família;
+- na rotina;
+- por uma resposta, um aceite, uma troca, um pedido de ajuda, uma curiosidade ou um convite feito sem perceber.
+
+Exemplo aprovado pelo Ceo para contato alienígena: uma pessoa ou casal misterioso, alto demais, magro demais ou sério demais, aborda o protagonista; ou alguém amigável demais faz o protagonista se sentir feliz e atraído, até ele próprio fazer o convite e deixar aquela presença entrar na vida dele.
+
+Toda história precisa ter um **convite identificável**: o momento em que o narrador deixou o ser entrar. Esse item entrou no checklist de aprovação.
+
+## Nomes e frases guardados
+
+Para séries, episódios, títulos ou frases de consequência:
+
+- Algo Veio Comigo
+- Tem Algo em Mim
+- Não Voltei Igual
+- Eu Não Estava Sozinho
+- Ele Sabe Meu Nome
+- Depois Daquela Noite
+- A Noite Não Acabou
+
+Nomes descartados por já existirem como canal no YouTube na conferência de 2026-12-23:
+
+- Depois Daquela Noite — vários canais, inclusive com o handle óbvio ocupado.
+- O Outro Lado da Porta — canal de terror/suspense com cerca de 35,9 mil inscritos e handle óbvio ocupado.
+
+Na mesma conferência, “Eu Deixei Entrar” não mostrou canal comum com nome exato e o handle óbvio retornou página indisponível. Isso não garante disponibilidade do @; a confirmação só acontece na criação do canal.
+
+## Equipe
+
+- **Ceo:** diretor criativo e dono. Inventa cada história com origem, meio, fim e detalhes; dá direção e aprova os portões.
+- **Guilinho:** gerente/produtor e cabeça pensante junto com o Ceo. Planeja, distribui, confere entregas, aplica o checklist e traz decisões.
+- **Agentes separados no Cue:** Desenvolvedor de Histórias, Roteirista, Diretor de Arte/Storyboard, Animador, Voz e Som, Editor, Título e Thumbnail, Publicação e Análise.
+- A pasta `equipe/` é documentação de origem e fica intacta. A versão mantida e de produção é `equipe-v2/`.
+
+## Identidade visual — como vamos fazer
+
+Antes da primeira história, definir o pacote visual do canal:
+
+1. **Conceito do logo:** símbolo simples e reconhecível em tamanho pequeno. Direção inicial para testar: uma porta entreaberta com luz vindo do outro lado e uma sombra/presença esperando, sem rosto detalhado.
+2. **Variações do logo:** versão principal, versão só símbolo para avatar, versão monocromática e versão para marca d’água.
+3. **Foto de perfil/avatar:** símbolo legível em círculo pequeno; sem texto miúdo.
+4. **Banner/capa do canal:** nome “Eu Deixei Entrar”, promessa curta e a porta/presença como imagem central, com área segura para celular, desktop e TV.
+5. **Paleta:** cores fixas do canal, com contraste forte para thumbnail.
+6. **Tipografia:** fonte principal para logo/banner/thumbnails, com licença comercial registrada.
+7. **Modelo de thumbnail:** composição repetível, texto curto, um foco visual por episódio e assinatura visual reconhecível sem virar repetição massificada.
+8. **Estilo das cenas:** direção de arte das animações, consistência de personagem e limites do que as ferramentas gratuitas conseguem fazer sem deformação.
+9. **Voz-assinatura:** timbre, ritmo, pausas e forma de dizer “Eu deixei entrar”.
+10. **Descrição do canal:** promessa, formato, aviso de ficção e convite para acompanhar.
+
+Processo de criação das artes:
+
+- Guilinho prepara briefings e prompts rigorosos para o Diretor de Arte/Storyboard e para as ferramentas de imagem.
+- Gerar poucas opções por vez, comparar em tamanho pequeno e em tela de celular.
+- Ceo escolhe direção e aprova a versão final.
+- Registrar ferramenta, licença e arquivos-fonte de cada arte aprovada.
+- Nada de usar rosto, voz, arte ou marca de terceiros sem consentimento/licença.
+- Custo zero até o piloto provar clique e retenção; ferramenta paga só com aprovação do Ceo.
+
+## Próximos passos
+
+1. Definir conceito visual e gerar primeiras opções de logo/avatar/banner.
+2. Definir paleta, tipografia e modelo de thumbnail.
+3. Testar voz-assinatura e estilo visual das cenas.
+4. Criar o canal e confirmar nome/@handle, somente com aprovação do Ceo.
+5. Ceo contar a primeira história; desenvolver, aplicar checklist e produzir o episódio 1.
