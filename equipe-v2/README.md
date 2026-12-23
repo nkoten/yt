@@ -3,10 +3,10 @@
 > Criada em 2026-12-23 pelo Guilinho, a pedido do Ceo.
 > A pasta `equipe/` continua intacta como documentação de origem.
 > **Esta é a versão que mantemos e colocamos em produção.**
-> Status: aguardando análise e aprovação do Ceo. Nada foi publicado no YouTube.
+> Status: versão aprovada pelo Ceo em 2026-12-23. Nome do canal decidido: **Eu Deixei Entrar**. Nada foi publicado no YouTube e o canal ainda não foi criado.
 
 ## A ideia em uma frase
-Um canal brasileiro de histórias animadas de terror/suspense com regras claras de sobrevivência, histórias **inventadas pelo Ceo**, desenvolvidas com agentes de IA por papéis separados, gerenciadas pelo Guilinho e aprovadas pelo Ceo nos pontos que importam. Canal estrangeiro só depois de o BR monetizar, ou por decisão conjunta com o pipeline já estável.
+**Eu Deixei Entrar** é um canal brasileiro de histórias animadas de suspense, terror e ficção sombria, narradas em primeira pessoa por quem viveu o contato com outro ser, com histórias **inventadas pelo Ceo**, desenvolvidas com agentes de IA por papéis separados, gerenciadas pelo Guilinho e aprovadas pelo Ceo nos pontos que importam. Canal estrangeiro só depois de o BR monetizar, ou por decisão conjunta com o pipeline já estável.
 
 ## Quem é quem
 
@@ -42,9 +42,16 @@ Documentos de comando:
 6. **Custo zero até haver sinal.** Ferramenta paga só quando um vídeo provar retenção e clique.
 7. **Nada publica sem checklist.** Direitos, regras da plataforma, crenças, pessoas reais, menores, licenças e divulgação de IA são verificados antes, não depois.
 
-## Hipótese de posicionamento (para o Ceo aprovar ou trocar)
-Terror com regras em lugares brasileiros reconhecíveis à noite — casas, condomínios, obras e reformas paradas — usando a experiência real do Ceo com casas e obra como diferencial de detalhe. Referência de formato: Manual Noturno. **Inspiração de formato, nunca cópia** de nome, personagens, regras, frases, arte ou estrutura de episódio.
-Público recomendado: jovens e adultos (não é conteúdo infantil; marcar corretamente no upload).
+## Identidade decidida (2026-12-23)
+- **Nome do canal:** Eu Deixei Entrar.
+- **Promessa:** histórias de quem deixou o outro lado entrar na própria vida.
+- **Formato:** animação acontecendo enquanto o narrador, em primeira pessoa, conta em detalhe uma história de suspense, terror ou ficção sombria envolvendo contato com outro ser (alienígena, vampiro, anjo, demônio, gnomo etc.). A história deve soar como se pudesse ter acontecido e dar essa sensação ao ouvinte, sem afirmar que aconteceu de fato; a descrição informa que é ficção.
+- **Regra do universo:** eles não invadem. Eles esperam ser convidados. E o terror está em perceber, tarde demais, qual foi o convite.
+- **Frase-assinatura:** o próprio nome do canal, **“Eu deixei entrar”**, usado dentro das histórias de forma natural. A repetição funciona como refrão de música: quem lembra a frase lembra o nome do canal e consegue espalhar.
+- Algumas histórias podem começar com algo vivido na infância e se desenrolar com o protagonista adulto, narrando a lembrança.
+- Manual Noturno foi apenas referência de formato (animação + narração), nunca cópia de nome, personagens, regras, frases, arte ou estrutura de episódio. O nosso canal é história detalhada, não manual de dicas de sobrevivência.
+- Público recomendado: jovens e adultos (não é conteúdo infantil; marcar corretamente no upload).
+- Nomes guardados para séries, episódios ou frases de consequência: Algo Veio Comigo, Tem Algo em Mim, Não Voltei Igual, Eu Não Estava Sozinho.
 
 ## Como um vídeo nasce (resumo)
 Ceo conta a ideia → Desenvolvedor de Histórias completa com ele → **Guilinho aplica o checklist de aprovação** → Roteirista + Título/Thumbnail em paralelo → Arte e Voz em paralelo → Animação → Edição → Ceo assiste e aprova → Publicação → Análise em 48h, 7 e 28 dias alimenta o próximo episódio.
