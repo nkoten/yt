@@ -7,7 +7,8 @@ Provar, com 3 episódios, que o formato segura clique e retenção em ritmo que 
 - 3 episódios longos de 8–12 minutos, um por vez, publicados a cada 1–2 semanas.
 - 2 Shorts derivados de cada episódio, sem entregar o final.
 - Custo zero: só ferramentas gratuitas com licença comercial clara e registrada.
-- Antes do episódio 1: definir nome do canal, promessa em uma frase, voz-assinatura e estilo visual. Sem isso, não produzir em série.
+- Nome do canal decidido em 2026-12-23: **Eu Deixei Entrar**. Promessa: histórias de quem deixou o outro lado entrar na própria vida.
+- Antes do episódio 1: definir voz-assinatura e estilo visual. Sem isso, não produzir em série.
 
 ## O que medir (por episódio, em 48h / 7d / 28d)
 - CTR da thumbnail/título.
