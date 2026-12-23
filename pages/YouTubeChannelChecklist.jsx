@@ -40,6 +40,8 @@ const gate = [
       'Escalada real, sem trecho morto no meio',
       'Desfecho paga a promessa',
       'Combina com a promessa única do canal',
+      'Convite identificável: o momento em que o narrador deixou o ser entrar',
+      'Frase-assinatura “Eu deixei entrar” entra de forma natural',
     ],
   },
   {
@@ -93,7 +95,8 @@ const gate = [
 ];
 
 const pilot = [
-  'Definir nome, promessa em uma frase, voz-assinatura e estilo visual',
+  'Nome e promessa definidos: Eu Deixei Entrar — histórias de quem deixou o outro lado entrar na própria vida',
+  'Definir logo, avatar, banner, paleta, tipografia, modelo de thumbnail, voz-assinatura e estilo visual',
   'Episódio 1: produzir, publicar e medir tempo real de produção',
   'Episódio 2: ajustar pelo que a análise do 1 mostrou',
   'Episódio 3: confirmar se o formato segura clique e retenção',
@@ -127,17 +130,20 @@ export default function YouTubeChannelChecklist() {
       <div className="max-w-5xl mx-auto space-y-8">
         <header className="space-y-3">
           <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-white">
-            🌙 Canal BR — produção v2
+            🚪 Eu Deixei Entrar — produção v2
           </h1>
           <p className="text-slate-300">
-            Histórias animadas de terror/suspense com regras de sobrevivência,
-            inventadas pelo Ceo, desenvolvidas por agentes separados no Cue e
-            gerenciadas pelo Guilinho. Canal estrangeiro só depois de o BR
-            monetizar, ou por decisão conjunta com o pipeline estável.
+            Histórias de quem deixou o outro lado entrar na própria vida.
+            Suspense, terror e ficção sombria em primeira pessoa, com contato
+            com outros seres, histórias inventadas pelo Ceo, desenvolvidas por
+            agentes separados no Cue e gerenciadas pelo Guilinho. Eles não
+            invadem. Eles esperam ser convidados. E o terror está em perceber,
+            tarde demais, qual foi o convite.
           </p>
           <p className="text-sm text-amber-300">
-            Status: aguardando análise do Ceo · Piloto de 3 episódios ·
-            1 vídeo a cada 1–2 semanas · custo zero até haver sinal
+            Status: nome e promessa decididos · artes, logo, voz e estilo em
+            definição · piloto de 3 episódios · 1 vídeo a cada 1–2 semanas ·
+            custo zero até haver sinal
           </p>
           <p className="text-sm text-slate-400">
             Documentação completa na pasta <code>equipe-v2/</code> do repo. A
