@@ -27,6 +27,7 @@
 8. `08-publicacao-e-analise.md` — descrição, capítulos, publicação assistida e leitura de métricas.
 
 Documentos de comando:
+- `identidade-do-canal.md` — nome, promessa, formato, regra do universo, frase-assinatura e processo das artes/logo.
 - `00-guilinho-gerente.md` — como o gerente trabalha e decide.
 - `checklist-aprovacao-historia.md` — o portão que toda história precisa passar antes de virar produção.
 - `fluxo-de-producao.md` — fases, portões de aprovação, paralelismo e formato de briefing/handoff.
