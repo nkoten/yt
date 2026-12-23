@@ -22,33 +22,6 @@
 | Pencil2D | Grátis | Animação simples |
 | Toon Boom | $22/mês | Produção profissional |
 | Animaker | Grátis / $16/mês | Templates prontos |   
-
-## Voz / Narração
-
-| Ferramenta | Preço | Uso |
-|---|---|---|
-| ElevenLabs | Grátis / $5/mês | Narração IA (PT+EN) |
-| Clipchamp | Grátis | TTS em PT-BR |
-| Play.ht | $15/mês | Múltiplas vozes |
-| Canva TTS | Grátis / Pro | Narração simples |
-
-## Edição de Vídeo
-
-| Ferramenta | Preço | Uso |
-|---|---|---|
-| CapCut | Grátis | Edição + cortes |
-| DaVinci Resolve | Grátis | Edição profissional |
-| Clipchamp | Grátis | Edição simples |
-| Premiere Pro | $23/mês | Edição profissional |
-
-## Trilha Sonora / SFX
-
-| Ferramenta | Preço | Uso |
-|---|---|---|
-| YouTube Audio Library | Grátis | Músicas + SFX |
-| Pixabay Music | Grátis | Músicas CC0 |
-| Epidemic Sound | $15/mês | Músicas com licença |
-
 ## Thumbnail
 
 | Ferramenta | Preço | Uso |
@@ -85,4 +58,4 @@
 | SEO | YouTube Studio |
 
 Ao escalar (após 500 inscritos):
-ElevenLabs + Leonardo AI Pro ≈ $20/mês   
+ElevenLabs + Leonardo AI Pro ≈ $20/mês
