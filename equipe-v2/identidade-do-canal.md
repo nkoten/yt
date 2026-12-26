@@ -2,7 +2,16 @@
 
 > Decisões tomadas por Ceo + Guilinho em 2026-12-23.
 > Este documento é a fonte oficial da identidade do canal dentro do projeto `nkoten/yt`.
-> Status: nome e promessa decididos; canal ainda não criado; artes, logo, voz e estilo visual em definição.
+> Status: canal criado e reservado em 2026-12-26 com o handle exato @EuDeixeiEntrar; artes finais, logo, voz e estilo visual em definição.
+
+## Canal criado
+
+- **Link:** https://www.youtube.com/@EuDeixeiEntrar
+- **Handle:** @EuDeixeiEntrar
+- **Criado em:** 2026-12-26
+- **Avatar atual:** temporário, silhueta alta demais na soleira iluminada, até a escolha final do símbolo/logo.
+- **Ajuste pendente:** o nome exibido nasceu como “@EuDeixeiEntrar”; trocar para “Eu Deixei Entrar” na personalização do canal.
+- **Descrição:** ainda não preenchida; texto preparado para colar está no fim deste documento.
 
 ## Nome e promessa
 
@@ -96,5 +105,17 @@ Processo de criação das artes:
 1. Definir conceito visual e gerar primeiras opções de logo/avatar/banner.
 2. Definir paleta, tipografia e modelo de thumbnail.
 3. Testar voz-assinatura e estilo visual das cenas.
-4. Criar o canal e confirmar nome/@handle, somente com aprovação do Ceo.
+4. Ajustar nome exibido para “Eu Deixei Entrar”, preencher descrição e confirmar verificação em duas etapas da Conta Google dona do canal.
 5. Ceo contar a primeira história; desenvolver, aplicar checklist e produzir o episódio 1.
+
+## Descrição preparada para o canal
+
+Histórias de quem deixou o outro lado entrar na própria vida.
+
+Eles não invadem. Eles esperam ser convidados. E o terror está em perceber, tarde demais, qual foi o convite.
+
+Aqui, cada episódio é uma história de suspense, terror e ficção sombria contada em primeira pessoa por quem viveu o contato com outro ser: alienígena, vampiro, anjo, demônio, gnomo... ou algo que ainda não tem nome.
+
+As histórias são ficção, contadas como se pudessem ter acontecido.
+
+Eu deixei entrar.
