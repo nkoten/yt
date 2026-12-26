@@ -10,8 +10,8 @@
 - **Handle:** @EuDeixeiEntrar
 - **Criado em:** 2026-12-26
 - **Avatar atual:** temporário, silhueta alta demais na soleira iluminada, até a escolha final do símbolo/logo.
-- **Ajuste pendente:** o nome exibido nasceu como “@EuDeixeiEntrar”; trocar para “Eu Deixei Entrar” na personalização do canal.
-- **Descrição:** ainda não preenchida; texto preparado para colar está no fim deste documento.
+- **Nome exibido:** Eu Deixei Entrar (ajustado pelo Ceo em 2026-12-26 e conferido na página pública).
+- **Descrição:** publicada em 2026-12-26 com o texto preparado abaixo; nenhum e-mail de contato comercial visível.
 
 ## Nome e promessa
 
@@ -105,7 +105,7 @@ Processo de criação das artes:
 1. Definir conceito visual e gerar primeiras opções de logo/avatar/banner.
 2. Definir paleta, tipografia e modelo de thumbnail.
 3. Testar voz-assinatura e estilo visual das cenas.
-4. Ajustar nome exibido para “Eu Deixei Entrar”, preencher descrição e confirmar verificação em duas etapas da Conta Google dona do canal.
+4. Confirmar verificação em duas etapas da Conta Google dona do canal.
 5. Ceo contar a primeira história; desenvolver, aplicar checklist e produzir o episódio 1.
 
 ## Descrição preparada para o canal
