@@ -33,3 +33,11 @@ Depois de gerar, responda em texto curto:
 - Qual variação lê melhor em 32x32?
 - Qual conta melhor "eles esperam ser convidados"?
 - Qual você escolheria como avatar e por quê?
+
+## Referências da primeira rodada
+
+Anexar ao Gemini as imagens originais escolhidas, sem depender da ordem da galeria:
+- Silhueta limpa em porta âmbar: base de leitura em tamanho pequeno.
+- Silhueta com textura de ilustração: base de clima e acabamento.
+- Porta entreaberta com presença esperando na sombra: base da regra do convite.
+- Mãos na maçaneta: guardar para thumbnail/cenas, não para o símbolo principal.
