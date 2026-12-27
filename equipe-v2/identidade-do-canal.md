@@ -131,3 +131,13 @@ Ceo aprovou a recomendação de sistema, não de imagem única:
 - **Regra visual:** a presença é ambígua e alta demais, sem rosto e sem anatomia de alienígena clássico; ela espera ser convidada.
 - **Ferramenta:** Gemini, delegada por Ceo em 2026-12-27, com briefing e conferência do Guilinho.
 - **Próximo passo:** banner no Gemini com `prompt-banner-gemini.md`; depois tipografia, modelo de thumbnail e voz-assinatura.
+
+## Correção da figura em 2026-12-27
+
+Ceo aprovou o sistema de composição, mas pediu para substituir a figura alta e magra, ainda alienígena demais, por uma figura próxima do homem que ele viu no quarto aos 9 anos:
+
+- Proporções de homem normal, parado de frente e imóvel.
+- Uniforme escuro ajustado, sem ser colado nem folgado, de tecido duro e denso, próximo da rigidez de couro/jaqueta de motoqueiro.
+- Capacete/máscara fina sob medida cobrindo a cabeça inteira, só um pouco mais larga que a cabeça, sem orelhas, viseira ou rosto.
+- Luz única vindo de trás: frente do corpo em negro absoluto; bordas e ombros desenhados pela luz, com dobras do tecido visíveis perto das bordas e sumindo para a frente.
+- Prompt de substituição: `prompt-figura-quarto-gemini.md`. Banner e avatar finais esperam essa figura.
