@@ -119,3 +119,15 @@ Aqui, cada episódio é uma história de suspense, terror e ficção sombria con
 As histórias são ficção, contadas como se pudessem ter acontecido.
 
 Eu deixei entrar.
+
+## Sistema visual escolhido em 2026-12-27
+
+Ceo aprovou a recomendação de sistema, não de imagem única:
+
+- **Arte principal:** silhueta com textura na porta âmbar (variação 3 do refino no Gemini). Uso: identidade do canal, capa de episódio, referência de clima e consistência.
+- **Símbolo simplificado:** versão pictograma (variação 4 do refino). Uso: avatar, marca d'água, ícone pequeno e repetição em thumbnails.
+- **Clima de banner e cenas:** porta entreaberta com presença esperando na sombra (variação 1 do refino). Uso: banner, cenas e thumbnails cinematográficas.
+- **Paleta:** fundo quase preto, luz âmbar/laranja quente, silhueta preta.
+- **Regra visual:** a presença é ambígua e alta demais, sem rosto e sem anatomia de alienígena clássico; ela espera ser convidada.
+- **Ferramenta:** Gemini, delegada por Ceo em 2026-12-27, com briefing e conferência do Guilinho.
+- **Próximo passo:** banner no Gemini com `prompt-banner-gemini.md`; depois tipografia, modelo de thumbnail e voz-assinatura.
