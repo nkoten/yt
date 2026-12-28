@@ -25,3 +25,14 @@ frente em negro absoluto, detalhe só nas bordas e nos ombros.
 ## Teto de produção
 - Episódio de 8-12 min: no máximo cerca de 30 cenas.
 - Cena reutilizável entre episódios quando o cenário se repete.
+
+## Teste aprovado (2026-12-28)
+Ceo subiu em assets/estilo das cenas/ as 3 cenas do Diretor de Arte:
+1. Quarto de criança: homem mascarado em contraluz na janela âmbar,
+   cama e ursinho em primeiro plano. Assinatura visual perfeita.
+2. Corredor: porta entreaberta, presença esperando meio escondida,
+   luz vazando no piso. Quase revelação no ponto certo.
+3. Rua: casal amigável demais sob o poste âmbar, sorrindo para a
+   câmera. Rosto iluminado aqui é exceção que funciona: o terror é
+   o sorriso, não a sombra.
+Veredito: estilo segura nas três situações. Identidade fechada.
