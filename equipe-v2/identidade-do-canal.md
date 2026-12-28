@@ -155,3 +155,12 @@ Sistema com a nova figura:
 - **Próximo passo:** Ceo trocar o avatar do canal; depois banner final com nome, tipografia e modelo de thumbnail.
 - **Banner publicado e verificado publicamente em 2026-12-28:** EU DEIXEI em creme, ENTRAR em âmbar, homem do quarto em contraluz à direita. Arquivo 2560x1440 preparado por Guilinho a partir do close gerado no Gemini.
 - **Marca-d'água preparada:** pictograma do homem na porta âmbar com fundo transparente; Ceo ainda a subir no Studio, vídeo inteiro. Pronomes em branco e colabs sem configurar por decisão de marca.
+
+## Voz do narrador (2026-12-28)
+- Ferramenta: Google AI Studio, Text to speech, estilo narration.
+- Speaker settings são filtros de busca, não configuração da voz.
+- Cada geração varia ritmo e pausas: produzir em blocos e escolher tomadas.
+- Finalistas ouvidos por Ceo: Cruz (grosso, lento), Daro (jovem próximo),
+  Ludo (jovem, preferido no geral), Mako (voz de YouTube).
+- Decisão: Ludo como voz principal; Daro como reserva.
+- A frase-assinatura gera várias tomadas até uma sair como confissão.
