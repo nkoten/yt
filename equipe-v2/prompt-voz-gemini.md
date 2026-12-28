@@ -31,3 +31,13 @@ Eu deixei entrar."
 3. A frase "Eu deixei entrar" fica na cabeça?
 4. Pronúncia do português brasileiro natural, sem tropeço?
 5. A mesma voz serve para vampiro, anjo, demônio e gnomo sem mudar o canal?
+
+## Como a ferramenta realmente funciona (descoberto por Ceo em 2026-12-28)
+- Speaker settings (language, gender, pitch, style, use case) são filtros para
+  encontrar speakers, não configurações que mudam a voz escolhida.
+- A alteração real fica no campo de texto: estilo de entrega
+  (narration, whisper, friendly, promote, podcast) e expressões entre
+  sinais de menor/maior, como respiração.
+- Teste 1: Finn, português, trecho dos 9 anos, 22,8s, pausas longas.
+- Teste 2: mesmo Finn e mesmo texto em narration, para comparar ritmo.
+- Whisper só para momentos pontuais de tensão, nunca o episódio inteiro.
