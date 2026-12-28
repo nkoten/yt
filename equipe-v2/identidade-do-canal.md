@@ -141,3 +141,15 @@ Ceo aprovou o sistema de composição, mas pediu para substituir a figura alta e
 - Capacete/máscara fina sob medida cobrindo a cabeça inteira, só um pouco mais larga que a cabeça, sem orelhas, viseira ou rosto.
 - Luz única vindo de trás: frente do corpo em negro absoluto; bordas e ombros desenhados pela luz, com dobras do tecido visíveis perto das bordas e sumindo para a frente.
 - Prompt de substituição: `prompt-figura-quarto-gemini.md`. Banner e avatar finais esperam essa figura.
+
+## Figura do quarto aprovada em 2026-12-28
+
+Ceo rodou o prompt da figura no Gemini e disse que as imagens capturaram bastante do homem que ele viu naquela noite.
+
+Sistema com a nova figura:
+- **Arte principal:** homem de proporções normais na porta âmbar entreaberta, uniforme rígido e máscara fina sem rosto.
+- **Avatar:** close da cintura para cima, porque a cabeça mascarada e os ombros leem melhor em tamanho pequeno.
+- **Símbolo simplificado:** pictograma do homem normal na porta âmbar.
+- **Banner/cenas:** figura de um lado com escuridão livre do outro; porta entreaberta escondendo parte dele para cenas e thumbnails.
+- **Luz:** contraluz com detalhe nas bordas/ombros e frente em negro absoluto.
+- **Próximo passo:** Ceo trocar o avatar do canal; depois banner final com nome, tipografia e modelo de thumbnail.
