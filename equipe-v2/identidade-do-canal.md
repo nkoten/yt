@@ -153,3 +153,5 @@ Sistema com a nova figura:
 - **Banner/cenas:** figura de um lado com escuridão livre do outro; porta entreaberta escondendo parte dele para cenas e thumbnails.
 - **Luz:** contraluz com detalhe nas bordas/ombros e frente em negro absoluto.
 - **Próximo passo:** Ceo trocar o avatar do canal; depois banner final com nome, tipografia e modelo de thumbnail.
+- **Banner publicado e verificado publicamente em 2026-12-28:** EU DEIXEI em creme, ENTRAR em âmbar, homem do quarto em contraluz à direita. Arquivo 2560x1440 preparado por Guilinho a partir do close gerado no Gemini.
+- **Marca-d'água preparada:** pictograma do homem na porta âmbar com fundo transparente; Ceo ainda a subir no Studio, vídeo inteiro. Pronomes em branco e colabs sem configurar por decisão de marca.
