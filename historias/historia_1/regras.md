@@ -21,3 +21,20 @@ Respostas de Ceo aos furos, 2026-12-28.
 10. Não repassar em 1 ano: desaparecimentos aceleram, Helena some
     aos poucos de fotos e memórias e por fim desaparece, e a
     maldição retrocede para quem ela mais ama. Sem saída limpa.
+
+## Aprofundamento de Ceo, 2026-12-28 (noite)
+- Linhagem é o canal correto; transferir fora é violação e o castigo
+  recai no transferidor. Voss tinha neta fazendo 15 e escolheu Helena
+  por covardia, não desespero. O incêndio foi a entidade cobrando.
+- Lara é o que a entidade foi negada: reivindicação, não preferência.
+- Vítimas: qualquer idade, sempre num momento de transição pessoal.
+  Os 15 anos valem só para o portador.
+- Helena tem 12 meses, até os 31, para achar quem faça 15; a entidade
+  corre para a próxima Voss. Janela da Lara fechada, mas ela segue
+  marcada e em risco.
+- Marta recusou transferir e vive a Fase 2 há anos, sumindo aos poucos.
+  Guarda a terceira opção: portador se apagar voluntariamente dissolve
+  a entidade, ao preço de nunca ter existido.
+- Três portas do final: transferir para a linhagem, transferir para
+  fora e repetir o castigo, ou quebrar apagando-se. Não fazer nada
+  entrega Lara.
