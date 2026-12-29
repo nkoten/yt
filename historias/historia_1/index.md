@@ -24,13 +24,13 @@ A entidade tem memória. Ela quer o que lhe foi tirado.
 
 ## **A Corrente**
 
-Marta foi a portadora. O prazo chegou. Ela se recusou a transferir — não quis condenar ninguém. A entidade a consumiu (Fase 3, desaparecimento existencial) e retrocedeu para o irmão, Voss, aos 15 dele. Marta não sumiu de uma vez. Está desbotando há anos. As pessoas esquecem. Ela some de câmeras. Mas ainda está aqui.
+Marta foi a portadora. O prazo chegou. Ela se recusou a transferir — não quis condenar ninguém. A entidade retrocedeu para o irmão, Voss, aos 15 dele, antes de terminar de consumi-la. Marta não sumiu de uma vez. Está desbotando há anos. As pessoas esquecem. Ela some de câmeras. Mas ainda está aqui.
 
 Voss incubou até os 30. Ativou. A filha Clara fazia 15. Ele olhou para ela e não teve coragem. A ideia de condenar a própria filha foi insuportável.
 
 Helena estava na porta. Recebendo uma encomenda para a festa.
 
-Ele a deixou entrar.
+Ela abriu a porta. Ela os deixou entrar.
 
 Disse que "conseguiu alguém para passar o que ele tem."
 
@@ -116,6 +116,10 @@ O hospital. O trauma. Os 15 anos de nada.
 
 Ela é a portadora. E precisa repassar.
 
+E a frase que ela nunca disse em voz alta finalmente sai:
+
+_"Eu deixei entrar."_
+
 A moça volta. É **Marta.**
 
 ---
@@ -130,7 +134,7 @@ Marta mostra as próprias fotos antigas. Nelas, ela está. Nas recentes, o rosto
 
 "Eu me recusei. Não quis que ninguém pagasse. Fiquei. E o irmão pagou."
 
-A corrente: Marta recusou. A entidade a consumiu e retrocedeu para Voss. Voss incubou. Ativou. Olhou para a filha Clara, que fazia 15. Não teve coragem. Escolheu Helena. O fogo foi a cobrança.
+A corrente: Marta recusou. A entidade retrocedeu para Voss antes de terminar com ela. Voss incubou. Ativou. Olhou para a filha Clara, que fazia 15. Não teve coragem. Escolheu Helena. O fogo foi a cobrança.
 
 "Ele tinha a Clara. Tinha. E olhou pra você na porta e pensou 'é uma estranha, não é minha filha.' E a entidade não esqueceu. O fogo não foi acidente. Foi cobrança."
 
@@ -152,7 +156,7 @@ Helena procura Clara. A mulher de 30 anos abre a porta. Olha para Helena. Vê a 
 
 Ninguém fala. O silêncio é o grito.
 
-Clara viveu 15 anos com pesadelos, enxaquecas, sensação de ser observada. Acha que é "coisa da idade." Nunca soube que _ela_ era o alvo. Nunca soube que o avô a protegeu com a mesma covardia que condenou a Helena.
+Clara viveu 15 anos com pesadelos, enxaquecas, sensação de ser observada. Acha que é "coisa da idade." Nunca soube que _ela_ era o alvo. Nunca soube que o pai a protegeu com a mesma covardia que condenou a Helena.
 
 Agora a filha dela é a cobrada.
 
@@ -164,7 +168,7 @@ Helena tem 12 meses. A entidade está puxando para a Lara. O relógio é duplo: 
 
 | **Porta**                           | **Consequência**                                                                                                                                            |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Transferir para Lara**            | Fecha o ciclo. A entidade volta ao canal correto. Clara finalmente entende o que escapou. Helena é livre. Mas condenou a bisneta do irmão que ela condenou. |
+| **Transferir para Lara**            | Fecha o ciclo. A entidade volta ao canal correto. Clara finalmente entende o que escapou. Helena é livre. Mas condenou a neta do homem que a condenou. |
 | **Transferir para fora da família** | Repete o erro do Voss. Fogo de novo. Castigo de novo. A entidade fica mais agressiva.                                                                       |
 | **Recusar (como Marta)**            | Some em 1 ano. Entidade retrocede para Lara. A corrente continua.                                                                                           |
 | **Quebrar (se apagar)**             | Entidade dissolve. Ninguém é condenado. Mas Helena _nunca existiu._ E Clara nunca saberá o que escapou.                                                     |
